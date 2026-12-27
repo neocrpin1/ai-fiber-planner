@@ -51,7 +51,8 @@ def avoid_street(street: str, from_plan: int | None = None) -> dict:
 
 @tool
 def set_rules(homes_per_splitter: int | None = None, extra_splitters: int | None = None, from_plan: int | None = None) -> dict:
-    """Makes a new plan with a changed rule. homes_per_splitter: the most homes on one splitter, 1 to 32.
+    """Makes a new plan with a changed rule. homes_per_splitter: the most homes on one splitter,
+    1 to 32, because the plan uses 1:32 splitters.
     extra_splitters: how many above the smallest possible number, 0 to 50; more means shorter cables."""
     changes = {k: v for k, v in (("homes_per_splitter", homes_per_splitter), ("extra_splitters", extra_splitters)) if v is not None}
     if not changes:
