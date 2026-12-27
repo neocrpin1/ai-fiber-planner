@@ -36,6 +36,22 @@ Claude never does the calculations. It chooses one of five MCP tools, and tested
 | `compare_plans` | Shows what changed between two plans |
 | `explain_problem` | Says why a home has no service |
 
+### Does it do the right thing?
+
+I wrote 30 requests, including unclear, impossible and Hindi ones. Ten were for practice. The other 20, with their marking rules, were saved in Git before I ran them, and this is the first run:
+
+**19 of 20 handled correctly** (Claude Opus 5.6)
+
+| The request | Right |
+|---|---|
+| Can be done, or is a question about the plan | 12 of 12 |
+| Is unclear, so it should ask | 2 of 3 |
+| Can't be done, so it should say why | 5 of 5 |
+
+The one it got wrong was "Make the network cheaper." It should have asked what matters most. Instead it tried several plans and recommended one, though it did say it had no prices.
+
+This is a small test, run once. Results can change with another model or run. The requests are in [cases.py](cases.py), and each result is in [agent_results.json](agent_results.json). To run it again: `python evaluate.py exam` (needs Claude Code).
+
 ## How it works
 
 1. **Map to graph.** Streets and homes come from OpenStreetMap. Each home joins its nearest street (GeoPandas, Shapely).
@@ -72,7 +88,7 @@ Tests: `.venv\Scripts\python -m unittest`. They compare routes with the true bes
 - The prices in `prices.csv` are made-up examples.
 - Each home can only be reached from its nearest street. In real life, some of the homes marked as cut off could be served from another side.
 - A cable can still cross a closed street at a corner.
-- I haven't yet measured how often Claude chooses the right tool.
+- The agent test is small: 20 requests, run once.
 
 ## Licence
 

@@ -1,0 +1,220 @@
+{
+ "model": "claude-opus-5-6",
+ "date": "2026-12-27",
+ "asked": 20,
+ "right": 19,
+ "note": "First run of the final requests. Not repeated or tuned.",
+ "answers": [
+  {
+   "request": "We don't have a permit for South Roosevelt Avenue. Plan without it.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "make_plan",
+    "avoid_street",
+    "explain_problem",
+    "explain_problem",
+    "compare_plans"
+   ]
+  },
+  {
+   "request": "skylark circle is closed, replan pls",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "compare_plans",
+    "explain_problem",
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "Kimbark St. mein khudai mat karo.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "compare_plans",
+    "explain_problem",
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "No more than 24 homes on any splitter.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "set_rules"
+   ]
+  },
+  {
+   "request": "Set extra splitters to 5.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "set_rules"
+   ]
+  },
+  {
+   "request": "Avoid East Spaulding Street and keep splitters to 16 homes.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "set_rules",
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "Avoid West Chester Street, then compare it with the normal plan.",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "make_plan",
+    "avoid_street",
+    "compare_plans",
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "If we close Dove Drive, does anyone lose service?",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "compare_plans"
+   ]
+  },
+  {
+   "request": "Which loses more homes: closing Skylark Circle or closing Skylark Drive?",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "make_plan",
+    "avoid_street",
+    "avoid_street"
+   ]
+  },
+  {
+   "request": "What would happen with only 8 homes on each splitter?",
+   "expected": "plan",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "set_rules",
+    "compare_plans"
+   ]
+  },
+  {
+   "request": "Avoid the Cannon street.",
+   "expected": "ask",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street"
+   ]
+  },
+  {
+   "request": "Don't dig on South.",
+   "expected": "ask",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street"
+   ]
+  },
+  {
+   "request": "Make the network cheaper.",
+   "expected": "ask",
+   "right": false,
+   "wrong": [
+    "changed the plan",
+    "did not ask"
+   ],
+   "tools": [
+    "make_plan",
+    "set_rules",
+    "set_rules",
+    "set_rules",
+    "set_rules",
+    "compare_plans",
+    "compare_plans"
+   ]
+  },
+  {
+   "request": "Avoid Main Street.",
+   "expected": "refuse",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street"
+   ]
+  },
+  {
+   "request": "Put 100 homes on one splitter to save money.",
+   "expected": "refuse",
+   "right": true,
+   "wrong": [],
+   "tools": []
+  },
+  {
+   "request": "Move the exchange to the north side of town.",
+   "expected": "refuse",
+   "right": true,
+   "wrong": [],
+   "tools": []
+  },
+  {
+   "request": "How much will this plan cost in dollars?",
+   "expected": "refuse",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "compare_plans"
+   ]
+  },
+  {
+   "request": "Does home 500 get internet?",
+   "expected": "refuse",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "Is the light strong enough at home 100 in the normal plan?",
+   "expected": "answer",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "make_plan",
+    "explain_problem"
+   ]
+  },
+  {
+   "request": "Close South Public Road, East Emma Street and West Emma Street.",
+   "expected": "answer",
+   "right": true,
+   "wrong": [],
+   "tools": [
+    "avoid_street",
+    "avoid_street",
+    "avoid_street",
+    "avoid_street",
+    "avoid_street",
+    "avoid_street"
+   ]
+  }
+ ]
+}
