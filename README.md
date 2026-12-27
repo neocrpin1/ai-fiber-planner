@@ -38,7 +38,7 @@ Claude never does the calculations. It chooses one of five MCP tools, and tested
 
 ### Does it do the right thing?
 
-I wrote 30 requests, including unclear, impossible and Hindi ones. Ten were for practice. The other 20, with their marking rules, were saved in Git before I ran them, and this is the first run:
+I wrote 30 requests, including unclear and impossible ones, and one in Hindi. Ten were for practice. The other 20, with their marking rules, were saved in Git before I ran them, and this is the first run:
 
 **19 of 20 handled correctly** (Claude Opus 5.6)
 
