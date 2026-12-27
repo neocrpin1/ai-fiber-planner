@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fiber-planner": {
+      "command": ".venv/Scripts/python",
+      "args": ["server.py"]
+    }
+  }
+}

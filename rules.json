@@ -1,0 +1,18 @@
+{
+  "homes_per_splitter": 32,
+  "extra_splitters": 2,
+  "fiber_db_per_km": 0.4,
+  "splitter_db": 17.6,
+  "connectors": 4,
+  "connector_db": 0.5,
+  "splices": 4,
+  "splice_db": 0.1,
+  "margin_db": 3.0,
+  "limit_db": 28.0,
+  "notes": {
+    "limit_db, connector_db, margin_db": "GPON class B+, https://support.omadanetworks.com/en/document/112365",
+    "splitter_db": "1:32 maximum, CommScope 13200S2S2CBAA and Clearfield datasheets",
+    "fiber_db_per_km, splice_db": "common planning values",
+    "connectors, splices": "assumed number on the way to each home"
+  }
+}

@@ -1,0 +1,7 @@
+item,unit,price
+Trench along streets,m,60
+Trench from street to home,m,25
+Fiber from exchange to splitters,m,0.5
+Fiber from splitters to homes,m,0.5
+Splitter 1:32,each,80
+Home box (ONT),each,50

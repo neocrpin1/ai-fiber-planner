@@ -1,0 +1,11 @@
+{
+  "homes": 409,
+  "simple_plan_metres": 6809,
+  "shared_plan_metres": 6198,
+  "saved_percent": 9.0,
+  "splitters": 15,
+  "fiber_without_splitters_metres": 702391,
+  "fiber_with_splitters_metres": 65785,
+  "longest_splitter_to_home_metres": 385,
+  "farthest_light_travels_metres": 3515
+}

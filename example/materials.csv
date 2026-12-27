@@ -1,0 +1,8 @@
+Item,Quantity,Unit,Example price (USD),Example cost (USD)
+Trench along streets,6198,m,60.0,371880
+Trench from street to home,7898,m,25.0,197450
+Fiber from exchange to splitters,26167,m,0.5,13084
+Fiber from splitters to homes,54884,m,0.5,27442
+Splitter 1:32,15,each,80.0,1200
+Home box (ONT),409,each,50.0,20450
+Total,,,,631506

@@ -1,0 +1,6 @@
+lessons/
+.venv/
+__pycache__/
+cache/
+output/
+map.html
